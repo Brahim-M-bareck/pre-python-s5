@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+}
+
+.test-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.test-window {
+  max-width: 100%;
+}
